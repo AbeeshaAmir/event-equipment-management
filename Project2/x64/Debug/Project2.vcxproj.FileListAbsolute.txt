@@ -1,0 +1,20 @@
+C:\Users\abees\Desktop\Project2\Project2\x64\Debug\Project2.vcxproj.AssemblyReference.cache
+C:\Users\abees\Desktop\Project2\Project2\x64\Debug\Project2.MyForm.resources
+C:\Users\abees\Desktop\Project2\Project2\x64\Debug\Project2.vcxproj.GenerateResource.cache
+C:\Users\abees\Desktop\Project2\Project2\x64\Debug\Project2.Dashboard.resources
+C:\Users\abees\Desktop\Project2\Project2\x64\Debug\Project2.EquipmentForm.resources
+C:\Users\abees\Desktop\Project2\Project2\x64\Debug\Project2.CustomerForm.resources
+C:\Users\abees\Desktop\Project2\Project2\x64\Debug\Project2.EventForm.resources
+C:\Users\abees\Desktop\Project2\Project2\x64\Debug\Project2.BookingForm.resources
+C:\Users\abees\Desktop\Project2\Project2\x64\Debug\Project2.MaintenanceForm.resources
+C:\Users\abees\Desktop\Project2\Project2\x64\Debug\Project2.ReportsForm.resources
+C:\Users\abees\Desktop\EVENT EQUIPMENT MANAGEMENT SYSTEM\Project2\x64\Debug\Project2.vcxproj.AssemblyReference.cache
+C:\Users\abees\Desktop\EVENT EQUIPMENT MANAGEMENT SYSTEM\Project2\x64\Debug\Project2.BookingForm.resources
+C:\Users\abees\Desktop\EVENT EQUIPMENT MANAGEMENT SYSTEM\Project2\x64\Debug\Project2.CustomerForm.resources
+C:\Users\abees\Desktop\EVENT EQUIPMENT MANAGEMENT SYSTEM\Project2\x64\Debug\Project2.Dashboard.resources
+C:\Users\abees\Desktop\EVENT EQUIPMENT MANAGEMENT SYSTEM\Project2\x64\Debug\Project2.EquipmentForm.resources
+C:\Users\abees\Desktop\EVENT EQUIPMENT MANAGEMENT SYSTEM\Project2\x64\Debug\Project2.EventForm.resources
+C:\Users\abees\Desktop\EVENT EQUIPMENT MANAGEMENT SYSTEM\Project2\x64\Debug\Project2.MaintenanceForm.resources
+C:\Users\abees\Desktop\EVENT EQUIPMENT MANAGEMENT SYSTEM\Project2\x64\Debug\Project2.MyForm.resources
+C:\Users\abees\Desktop\EVENT EQUIPMENT MANAGEMENT SYSTEM\Project2\x64\Debug\Project2.ReportsForm.resources
+C:\Users\abees\Desktop\EVENT EQUIPMENT MANAGEMENT SYSTEM\Project2\x64\Debug\Project2.vcxproj.GenerateResource.cache
